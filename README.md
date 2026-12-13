@@ -7,8 +7,6 @@ i anomaliach, wszystko w przeglądarce, bez chmury. Dane zostają u Ciebie.
 > Pobierz, zainstaluj i korzystaj **14 dni za darmo w pełnej wersji (FULL)**. Potem
 > aktywujesz licencję, żeby działać dalej.
 
-**Twórca:** Piotr Pęsiek · © 2026 Piotr Pęsiek. Wszelkie prawa zastrzeżone.
-
 ![Pulpit LAN Monitor](obrazy/pulpit.png)
 
 ## Dla kogo
@@ -25,26 +23,14 @@ i anomaliach, wszystko w przeglądarce, bez chmury. Dane zostają u Ciebie.
 - **Instalacja jako usługa systemowa** (Windows) startuje z komputerem, działa w tle.
 
 ## Pobierz
-**Windows** (1.27): **[⬇ LANMonitor-Setup-1.27.exe](../../releases/latest/download/LANMonitor-Setup-1.27.exe)** Windows 10/11 (64‑bit), uruchom **jako administrator**.
+**Windows** (1.26): **[⬇ LANMonitor-Setup-1.26.exe](../../releases/latest/download/LANMonitor-Setup-1.26.exe)** Windows 10/11 (64‑bit), uruchom **jako administrator**.
 
-**Linux** (1.27, pakiet .deb): **[⬇ lanmonitor_1.27.0_amd64.deb](../../releases/latest/download/lanmonitor_1.27.0_amd64.deb)** Debian/Ubuntu (amd64), wersja utwardzona. Szczegóły: **[LINUX.md](LINUX.md)**.
+**Linux** (1.26, pakiet .deb): **[⬇ lanmonitor_1.26.0_amd64.deb](../../releases/latest/download/lanmonitor_1.26.0_amd64.deb)** Debian/Ubuntu (amd64), wersja utwardzona. Szczegóły: **[LINUX.md](LINUX.md)**.
 
 Pełne wymagania sprzętowe i wydajność **[WYMAGANIA.md](WYMAGANIA.md)**.
-Sumy kontrolne SHA‑256 plików: `SHA256SUMS` w [wydaniu](../../releases/latest). Poprzednie wersje: [wszystkie wydania](../../releases).
-
-## Co nowego w 1.27
-- **Konta i role**: imienne konta (administrator, operator, podgląd, klient), logowanie SSO
-  (OIDC, np. Entra ID / Google / Keycloak, oraz LDAP / Active Directory) i klucze dostępu (passkeys).
-- **Tryb MSP**: wielu klientów (najemców) w jednej instalacji, portal klienta, raporty PDF z własnym logo.
-- **Integracje**: zgłoszenia (GLPI, Jira, Redmine, osTicket), NetBox, alarmy z Suricaty i Zeeka,
-  monitoring tuneli WireGuard i Tailscale.
-- **Analiza**: zasięg awarii (co padnie razem z urządzeniem), zgodność konfiguracji z zasadami,
-  odciski TLS (JA3/JA4) z listą blokad, pomiar zużycia energii.
-- **Utrzymanie**: podpisane aktualizacje z możliwością wycofania, gotowe profile konfiguracji,
-  narzędzia RODO (eksport i usuwanie danych).
 
 ## Szybki start
-1. Uruchom `LANMonitor-Setup-1.27.exe` (jako administrator).
+1. Uruchom `LANMonitor-Setup-1.26.exe` (jako administrator).
 2. Otwórz pulpit: `http://localhost:8787`.
 3. Korzystasz z pełnej wersji przez 14 dni. Aby działać dalej, aktywuj licencję:
    patrz **[JAK_AKTYWOWAC.md](JAK_AKTYWOWAC.md)**.
